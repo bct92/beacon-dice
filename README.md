@@ -1,6 +1,6 @@
 # Beacon Dice
 
-A static dice roller that uses browser cryptographic randomness by default, with optional NIST Randomness Beacon and drand randomness sources. It includes six editable dice presets, per-die symbol faces, modifiers, advantage/disadvantage, and recent-roll history.
+A static dice roller that uses browser cryptographic randomness by default, with optional NIST Randomness Beacon and drand randomness sources. It includes six editable dice presets that can be selected together, mixed dice pools with multiple count and die-size groups, per-die symbol faces, per-group modifiers and advantage/disadvantage, and recent-roll history.
 
 The drand option uses the latest League of Entropy mainnet round and provides a link to its public receipt. The app does not verify the round's BLS signature locally.
 
